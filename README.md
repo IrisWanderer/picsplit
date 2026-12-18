@@ -1,6 +1,6 @@
 Local web app to split one image into multiple horizontally  
 
-https://palenightwanderer.github.io/picsplit/
+https://iriswanderer.github.io/picsplit/
 
 Made with Svelte + Vite + Canvas
 
